@@ -214,7 +214,7 @@ fun ExploreScreen(
                             )
                         }
                         Text(
-                            text = "Lumina Health Clinic",
+                            text = "Rishi Hospital",
                             fontSize = 28.sp,
                             fontWeight = FontWeight.Bold,
                             color = com.example.ui.theme.ClinicTextPrimary,
@@ -381,7 +381,7 @@ fun ExploreScreen(
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        text = "Lumina provides world-class diagnostic and specialized care. Our clinical procedures run offline-first with zero waiting lines. Schedule physical doctor consultations responsively, review patient backlogs, and submit patient reports efficiently.",
+                        text = "Rishi Hospital provides world-class diagnostic and specialized care. Our clinical procedures run offline-first with zero waiting lines. Schedule physical doctor consultations responsively, review patient backlogs, and submit patient reports efficiently.",
                         fontSize = 14.sp,
                         color = com.example.ui.theme.ClinicTextSecondary,
                         lineHeight = 22.sp
